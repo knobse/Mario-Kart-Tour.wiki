@@ -1,1 +1,1 @@
-Welcome to the Mario-Kart-Tour wiki!
+Because public information helps everyone!

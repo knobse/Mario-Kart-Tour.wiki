@@ -1,4 +1,5 @@
 Patches 1.1.0
+
 | What             | Offset      | Patch      |
 | ---------------- | ----------- | ---------- |
 | Jailbreak Bypass | 0x1018A6A78 | 0xC0035FD6 |

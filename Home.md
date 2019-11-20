@@ -4,7 +4,7 @@
 
 ZST Dictionaries (coming soon)
 * 1.1.1
-* 1.2.0
+* 1.2.1
 
 IOS Patches
 * 1.1.1

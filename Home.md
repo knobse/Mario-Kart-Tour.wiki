@@ -3,12 +3,16 @@
 ***
 
 ZST Dictionaries (coming soon)
+* 1.0.2
 * 1.1.1
 * 1.2.1
 
+ZST Tool
+* [Zst_Decompress](https://github.com/PhoenixICE/MarioKartTour-Zst_Decompress)
+
 IOS Patches
-* 1.1.1
-* 1.2.0
+* [1.1.1](https://github.com/knobse/Mario-Kart-Tour/wiki/Patches-1.1.1)
+* [1.2.0](https://github.com/knobse/Mario-Kart-Tour/wiki/Patches-1.2.0)
 
 ***
 

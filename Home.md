@@ -10,8 +10,8 @@
 
 **ZST Tool**  
 by: [PhoenixICE](https://github.com/PhoenixICE)
-* [Zst_Decompress](https://github.com/PhoenixICE/MarioKartTour-Zst_Decompress)
-by: [kuronosuFear](https://github.com/kuronosuFear)
+* [Zst_Decompress](https://github.com/PhoenixICE/MarioKartTour-Zst_Decompress)  
+by: [kuronosuFear](https://github.com/kuronosuFear)  
 * [MarioKartTourTools](https://github.com/kuronosuFear/MarioKartTourTools)
 
 **IOS Patches**  

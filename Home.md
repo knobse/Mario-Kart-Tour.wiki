@@ -11,6 +11,8 @@
 **ZST Tool**  
 by: [PhoenixICE](https://github.com/PhoenixICE)
 * [Zst_Decompress](https://github.com/PhoenixICE/MarioKartTour-Zst_Decompress)
+by: [kuronosuFear](https://github.com/kuronosuFear)
+* [MarioKartTourTools](https://github.com/kuronosuFear/MarioKartTourTools)
 
 **IOS Patches**  
 by: [0xSUBZ3R0](https://iosgods.com/profile/6097-0xsubz3r0/) & [NoFearGG](https://iosgods.com/profile/760938-nofeargg/)

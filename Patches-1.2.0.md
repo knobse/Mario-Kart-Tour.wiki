@@ -6,8 +6,8 @@ Patches 1.2.0
 
 | | | Notes |
 | - | - | - |
-| Offset           | 0x1018F0248 | |
-| Patch            | 0xC0035FD6  | RET |
+| **Offset**           | 0x1018F0248 | |
+| **Patch**            | 0xC0035FD6  | RET |
 
 ***
 
@@ -15,8 +15,8 @@ Patches 1.2.0
 
 | | | Notes |
 | - | - | - |
-| Offset           | 0x102DD9A80 | |
-| Patch            | 0xA1924191  | ADD	X1, X21, #0x64, LSL #12 |
+| **Offset**           | 0x102DD9A80 | |
+| **Patch**            | 0xA1924191  | ADD	X1, X21, #0x64, LSL #12 |
 |                  | 0xE1FF9FD2  | MOVZ	X1, #0xFFFF |
 
 ***
@@ -25,11 +25,11 @@ Patches 1.2.0
 
 | | | Notes |
 | - | - | - |
-| Offset           | 0x101808B30 | |
+| **Offset**           | 0x101808B30 | |
 |                  | 0x10245C6F0 | |
 |                  | 0x102874BCC | |
 |                  | 0x102FA04F8 | |
-| Patch            | 0x01900111  | ADD	W1, W0, #0x64 = 100 |
+| **Patch**            | 0x01900111  | ADD	W1, W0, #0x64 = 100 |
 |                  | 0x018C0111  | ADD	W1, W0, #0x63 = 99  |
 
 ***
@@ -40,6 +40,6 @@ Patches 1.2.0
 
 | | | Notes |
 | - | - | - |
-| Offset           | 0x1017DE2EC | |
-| Patch            | 0xF87C8052  | MOVZ	W24, #0x3E7 = 999 |
+| **Offset**           | 0x1017DE2EC | |
+| **Patch**            | 0xF87C8052  | MOVZ	W24, #0x3E7 = 999 |
 |                  | 0xE1FF9FD2  | MOVZ	X1, #0xFFFF = 65k |

@@ -1,4 +1,4 @@
-Patches 1.2.0
+<p align="center"> Patches 1.2.0 </p>
 
 ***
 

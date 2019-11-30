@@ -11,17 +11,18 @@
 
 ***
 
-**Coins multiplier :** more coin rewards after a race (op in coin rush) 
+**Coins :** more coin rewards after a race (op in coin rush) 
 
 | | | Notes |
 | - | - | - |
 | **Offset**           | 0x102DD9A80 | |
-| **Patch**            | 0xA1924191  | ADD	X1, X21, #0x64, LSL #12 |
-| <div align="right">_OR_</div> | 0xE1FF9FD2  | MOVZ	X1, #0xFFFF |
+| **Patch**            | 0xA1924191  | ADD	X1, X21, #0x64, LSL #12 = 100 |
+| <div align="right">_OR_</div> | 0xE1FF9FD2  | MOVZ	X1, #0xFFFF = 65k |
+| <div align="right">_OR_</div> | 0xE10313AA  | MOV	X1, X19 = start race with 999 end with more|
 
 ***
 
-**Tickets :** spend (1) to get more (100)
+**Tickets :** spend some tickets(1) to get more even more tickets(100) [in race & in store]
 
 | | | Notes |
 | - | - | - |
@@ -29,7 +30,8 @@
 | <div align="right">_AND_</div> | 0x10245C6F0 | |
 | <div align="right">_AND_</div> | 0x102874BCC | |
 | <div align="right">_AND_</div> | 0x102FA04F8 | |
-| **Patch**            | 0x01900111  | ADD	W1, W0, #0x64 = 100 |
+| **Patch**            | 0x01100E11  | ADD	W1, W0, #0x384 = 900 |
+| <div align="right">_OR_</div> | 0x01900111  | ADD	W1, W0, #0x64 = 100  |
 | <div align="right">_OR_</div> | 0x018C0111  | ADD	W1, W0, #0x63 = 99  |
 
 ***

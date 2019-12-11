@@ -24,6 +24,6 @@
 | - | - | - |
 | **806-6502** | An error has occured  | you are not passing safetynet (root/emulator) |
 | **806-6503** | An error has occured  | you are not passing safetynet (root/emulator) |
-| **806-9090** | An error has occured  | ?CSharpException? |
+| **806-9090** | An error has occured  | no/wrong nickname given (CSharpException) |
 
 ***

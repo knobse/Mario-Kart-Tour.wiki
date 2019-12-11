@@ -22,6 +22,7 @@
 
 | Code | InGame | Notes |
 | - | - | - |
+| **806-6502** | An error has occured  | you are not passing safetynet (root/emulator) |
 | **806-6503** | An error has occured  | you are not passing safetynet (root/emulator) |
 | **806-9090** | An error has occured  | ?CSharpException? |
 

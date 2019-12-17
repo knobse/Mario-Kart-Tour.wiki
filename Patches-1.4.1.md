@@ -30,3 +30,14 @@
 | <div align="right">_AND_</div> | 0x103612240 |  |
 | <div align="right">_AND_</div> | 0x101D32F08 |  |
 | **Patch**            | 0x01900111  | ADD	W1, W0, #0x64 = 100  |
+
+***
+
+**Multi Items :** a lot is happening here:  
+* **65k** : for all tickets earned & stars after race  
+* **max level** : for purchased & won items (characters / karts / gliders)  
+
+| | | Notes |
+| - | - | - |
+| **Offset**           | 0x103010F68 |  |
+| **Patch**            | 0xF87C8052  | MOVZ	W24, #0x3E7 = 999 |

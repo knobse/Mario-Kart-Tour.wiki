@@ -3,8 +3,8 @@ Driver-Id
 
 | ID | Key | Notes |
 | - | - | - |
-| 1 | DK |
-| 2 | Kinopio |
+| 1 | DK | Donkey Kong |
+| 2 | Kinopio | Toad |
 | 3 | Koopa |
 | 4 | Luigi |
 | 5 | Mario |
@@ -13,23 +13,23 @@ Driver-Id
 | 9 | Yoshi |
 | 10 | Heyho | Shy Guy |
 | 11 | Daisy |
-| 12 | HoneKoopa |
-| 13 | Jugem |
-| 14 | Karon |
-| 15 | KingTeresa |
-| 16 | Kinopico |
-| 17 | KoopaJr |
+| 12 | HoneKoopa | Dry Bowser |
+| 13 | Jugem | Lakitu |
+| 14 | Karon | Dry Bones |
+| 15 | KingTeresa | King Boo |
+| 16 | Kinopico | Toadette |
+| 17 | KoopaJr | Bowser Jr. |
 | 18 | MetalMario |
 | 19 | MetalPeach |
 | 20 | Waluigi |
 | 21 | Wario |
 | 22 | Rosetta |
-| 23 | BbDaisy |
-| 24 | BbLuigi |
-| 25 | BbMario |
-| 26 | BbPeach |
+| 23 | BbDaisy | Baby Daisy |
+| 24 | BbLuigi | Baby Luigi |
+| 25 | BbMario | Baby Mario |
+| 26 | BbPeach | Baby Peach |
 | 27 | BbRosetta |
-| 29 | GoldMario |
+| 29 | GoldMario | Gold Mario |
 | 30 | Iggy |
 | 31 | Larry |
 | 32 | Lemmy |

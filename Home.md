@@ -9,11 +9,23 @@
 * 1.2.1
 
 **ZST Tool**  
-by: [PhoenixICE](https://github.com/PhoenixICE)
 * [Zst_Decompress](https://github.com/PhoenixICE/MarioKartTour-Zst_Decompress)  
-
+by: [PhoenixICE](https://github.com/PhoenixICE)
+* [MarioKartTourTools](https://github.com/kuronosuFear/MarioKartTourTools)  
 by: [kuronosuFear](https://github.com/kuronosuFear)  
-* [MarioKartTourTools](https://github.com/kuronosuFear/MarioKartTourTools)
+
+***
+
+**Internal Item ID Types**  
+* [0 = Driver / Pilot](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-0-=-DriverID)
+* [1 = Body](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-1-=-BodyKey)
+* [2 = Tire](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-2-=-TireKey)
+* [3 = Wing / Glider](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-3-=-WingID)
+* [5 = Wappen / Badge](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-5-=-Badge)
+* 7 = Machine / Kart
+* 9 = Ticket
+
+***
 
 **IOS Patches**  
 by: [0xSUBZ3R0](https://iosgods.com/profile/6097-0xsubz3r0/) & [NoFearGG](https://iosgods.com/profile/760938-nofeargg/) & Others who like to stay hidden

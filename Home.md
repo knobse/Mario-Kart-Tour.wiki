@@ -17,7 +17,7 @@ by: [kuronosuFear](https://github.com/kuronosuFear)
 ***
 
 **Internal Item ID Types**  
-* [0 = Driver / Pilot](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-0-=-DriverID)
+* [0 = Driver / Pilot / Character](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-0-=-DriverID)
 * [1 = Body](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-1-=-BodyKey)
 * [2 = Tire](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-2-=-TireKey)
 * [3 = Wing / Glider](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-3-=-WingID)

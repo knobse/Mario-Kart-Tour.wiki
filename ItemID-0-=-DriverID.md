@@ -19,7 +19,7 @@ Driver-Id
 | 15 | KingTeresa | King Boo |
 | 16 | Kinopico | Toadette |
 | 17 | KoopaJr | Bowser Jr. |
-| 18 | MetalMario |
+| 18 | MetalMario | Metal Mario |
 | 19 | MetalPeach |
 | 20 | Waluigi |
 | 21 | Wario |
@@ -38,18 +38,18 @@ Driver-Id
 | 35 | Roy |
 | 37 | Wendy |
 | 40 | MarioSanta |
-| 41 | Pauline |
-| 43 | MarioHakama |
-| 44 | PeachKimono |
-| 46 | PeachSummer |
-| 47 | MarioBandman |
+| 41 | Pauline | Pauline |
+| 43 | MarioHakama | Hakama Mario |
+| 44 | PeachKimono | Kimono Peach |
+| 46 | PeachSummer | Vacation Peach |
+| 47 | MarioBandman | Musician Mario |
 | 50 | DiddyKong |
-| 57 | Kinopeach |
+| 57 | Kinopeach | Peachette |
 | 70 | Heyho_Black |
 | 80 | KinopioPitCrew |
 | 89 | WaluigiBusDriver |
 | 117 | NokonokoRace_Red |
-| 126 | HeyhoCook |
-| 131 | KingTeresaLM |
-| 132 | RosettaWitch |
+| 126 | HeyhoCook | Chef Shy Guy |
+| 131 | KingTeresaLM | King Boo (Luigis Mansion) |
+| 132 | RosettaWitch | Halloween Rosalina |
 | 142 | DaisyHoliday |

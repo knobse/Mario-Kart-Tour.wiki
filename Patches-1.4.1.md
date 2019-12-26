@@ -18,6 +18,7 @@
 | - | - | - |
 | **Offset**           | 0x102636DCC | MOV	X1, X21 |
 | **Patch**            | 0xA1924191  | ADD	X1, X21, #0x64, LSL #12 = 100 |
+| <div align="right">_OR_</div> | 0xE10313AA  | MOV	X1, X19 = start race with 999 end with more|
 
 ***
 
@@ -29,7 +30,8 @@
 | <div align="right">_AND_</div> | 0x10227F19C | SUB	W1, W0, W20 |
 | <div align="right">_AND_</div> | 0x103612240 | SUB	W1, W0, #1 |
 | <div align="right">_AND_</div> | 0x101D32F08 | SUB	W1, W0, W19 |
-| **Patch**            | 0x01900111  | ADD	W1, W0, #0x64 = 100  |
+| **Patch**            | 0x01100E11  | ADD	W1, W0, #0x384 = 900 |
+| <div align="right">_OR_</div> | 0x01900111  | ADD	W1, W0, #0x64 = 100  |
 
 ***
 

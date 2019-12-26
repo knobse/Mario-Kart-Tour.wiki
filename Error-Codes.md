@@ -29,6 +29,7 @@
 | **806-6503** | An error has occured. | you are not passing safetynet (root/emulator) |
 | **806-7220** | Could not subscribe. Please verify the details of your Apple ID or Google Account. |
 | **806-7245** | An error has occured. You may not be signed in to your Google account. |
+| **806-9021** |  | not able to download |
 | **806-9090** | An error has occured. | no/wrong nickname given (CSharpException) |
 
 ***

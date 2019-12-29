@@ -14,7 +14,7 @@ Wing-Id
 | 30026 | Wing_Std_Blue |
 | 30027 | Wing_Std_Brown |
 | 30028 | Wing_Std_EmeraldGreen |
-| 30029 | Wing_Std_Gold |
+| 30029 | Wing_Std_Gold | Gold Glider |
 | 30030 | Wing_Std_Gray |
 | 30031 | Wing_Std_Green |
 | 30032 | Wing_Std_LightBlue |
@@ -49,7 +49,10 @@ Wing-Id
 | 30141 | Wing_DevilW_Purple | Wicked Wings |
 | 30143 | Wing_TaxiKite_Yellow | Fare Flier |
 | 30145 | Wing_Star_Yellow | Starchute |
+| 30148 |  | Pink Flower Glider |
 | 30150 | Wing_Std_3color | Le Tricolore |
 | 30172 | Wing_WarioKite_SignWaluige | Waluigi Wing |
 | 30174 | Wing_Ribbon_Holiday | Glitter Glider |
+| 30177 |  | Gift Glider |
+| 30179 |  | New Year's 2020 |
 | 30184 | Wing_Parafoil_3colorArrow | Soaring Jack |

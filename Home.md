@@ -17,7 +17,7 @@ by: [kuronosuFear](https://github.com/kuronosuFear)
 ***
 
 **Item ID List**  
-Internal IDs for Item Types used by the game
+Internal IDs for Item Types used by the game  
 thanks: [Trainiax](https://pastebin.com/z5dpiAAU)
 * [0 = Driver / Pilot / Character](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-0-=-DriverID)
 * [1 = Body](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-1-=-BodyKey)

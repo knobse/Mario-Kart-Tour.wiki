@@ -37,7 +37,7 @@ Driver-Id
 | 34 | Morton | Morton |
 | 35 | Roy | Roy |
 | 37 | Wendy | Wendy |
-| 38 |  | Birdo |
+| 38 | Catherine | Birdo |
 | 40 | MarioSanta | Mario (Santa) |
 | 41 | Pauline | Pauline |
 | 43 | MarioHakama | Hakama Mario |
@@ -47,7 +47,7 @@ Driver-Id
 | 50 | DiddyKong | Diddy Kong |
 | 57 | Kinopeach | Peachette |
 | 70 | Heyho_Black | Black Shy Guy |
-| 79 |  | Yoshi (Reindeer) |
+| 79 | YoshiReindeer | Yoshi (Reindeer) |
 | 80 | KinopioPitCrew | Toad (Pit Crew) |
 | 89 | WaluigiBusDriver |
 | 117 | NokonokoRace_Red | Red Koopa (Freerunning) |
@@ -55,4 +55,4 @@ Driver-Id
 | 131 | KingTeresaLM | King Boo (Luigis Mansion) |
 | 132 | RosettaWitch | Halloween Rosalina |
 | 142 | DaisyHoliday | Daisy (Holiday Cheer) |
-| 144 |  | Pauline (Party Time) |
+| 144 | PaulineParty | Pauline (Party Time) |

@@ -18,12 +18,13 @@ by: [kuronosuFear](https://github.com/kuronosuFear)
 
 **Item ID List**  
 Internal IDs for Item Types used by the game
+thanks: [Trainiax](https://pastebin.com/z5dpiAAU)
 * [0 = Driver / Pilot / Character](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-0-=-DriverID)
 * [1 = Body](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-1-=-BodyKey)
 * [2 = Tire](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-2-=-TireKey)
 * [3 = Wing / Glider](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-3-=-WingID)
 * [5 = Wappen / Badge](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-5-=-Badge)
-* 7 = Machine / Kart
+* [7 = Machine / Kart](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-7-=-Machine)
 * 9 = Ticket
 
 ***

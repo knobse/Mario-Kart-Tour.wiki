@@ -17,6 +17,7 @@ TireKey
 | 20042 | TireK_SmallR_Red |
 | 20043 | TireK_Sponge_Orange |
 | 20044 | TireK_Std_Gold |
+| 20045 | TireK_StdB_Blue |
 | 20047 | TireK_StdSFC_Gold |
 | 20049 | TireK_Wood7_Brown |
 | 20050 | TireK_Wood8_Brown |

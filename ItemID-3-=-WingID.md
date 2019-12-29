@@ -49,10 +49,10 @@ Wing-Id
 | 30141 | Wing_DevilW_Purple | Wicked Wings |
 | 30143 | Wing_TaxiKite_Yellow | Fare Flier |
 | 30145 | Wing_Star_Yellow | Starchute |
-| 30148 |  | Pink Flower Glider |
+| 30148 | Wing_Flower8_Pink | Pink Flower Glider |
 | 30150 | Wing_Std_3color | Le Tricolore |
 | 30172 | Wing_WarioKite_SignWaluige | Waluigi Wing |
 | 30174 | Wing_Ribbon_Holiday | Glitter Glider |
-| 30177 |  | Gift Glider |
-| 30179 |  | New Year's 2020 |
+| 30177 | Wing_PresentBox_Holiday | Gift Glider |
+| 30179 | Wing_NewYear2020_Purple | New Year's 2020 |
 | 30184 | Wing_Parafoil_3colorArrow | Soaring Jack |

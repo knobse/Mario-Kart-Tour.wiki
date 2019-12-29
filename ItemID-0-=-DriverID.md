@@ -20,7 +20,7 @@ Driver-Id
 | 16 | Kinopico | Toadette |
 | 17 | KoopaJr | Bowser Jr. |
 | 18 | MetalMario | Metal Mario |
-| 19 | MetalPeach |
+| 19 | MetalPeach | Pink Gold Peach |
 | 20 | Waluigi | Waluigi |
 | 21 | Wario | Wario |
 | 22 | Rosetta | Rosalina |
@@ -49,7 +49,7 @@ Driver-Id
 | 70 | Heyho_Black | Black Shy Guy |
 | 79 | YoshiReindeer | Yoshi (Reindeer) |
 | 80 | KinopioPitCrew | Toad (Pit Crew) |
-| 89 | WaluigiBusDriver |
+| 89 | WaluigiBusDriver | Waluigi (Bus Driver) |
 | 117 | NokonokoRace_Red | Red Koopa (Freerunning) |
 | 126 | HeyhoCook | Chef Shy Guy |
 | 131 | KingTeresaLM | King Boo (Luigis Mansion) |

@@ -25,7 +25,7 @@ thanks: [Trainiax](https://pastebin.com/z5dpiAAU)
 * [3 = Wing / Glider](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-3-=-WingID)
 * [5 = Wappen / Badge](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-5-=-Badge)
 * [7 = Machine / Kart](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-7-=-Machine)
-* 9 = Ticket
+* [9 = Ticket](https://github.com/knobse/Mario-Kart-Tour/wiki/ItemID-9-=-Ticket)
 
 ***
 

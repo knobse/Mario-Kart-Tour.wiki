@@ -3,7 +3,7 @@
 ***
 
 **ZST Dictionaries**  
-(coming soon)
+(ask on discord)
 * 1.0.2
 * 1.1.1
 * 1.2.1
@@ -37,7 +37,7 @@ by: [0xSUBZ3R0](https://iosgods.com/profile/6097-0xsubz3r0/) & [NoFearGG](https:
 * [1.4.0](https://github.com/knobse/Mario-Kart-Tour/wiki/Patches-1.4.0)
 * [1.4.1](https://github.com/knobse/Mario-Kart-Tour/wiki/Patches-1.4.1)
 * [1.6.0](https://github.com/knobse/Mario-Kart-Tour/wiki/Patches-1.6.0)
-* 2.0.0 Coming Soon
+* [2.0.0](https://github.com/knobse/Mario-Kart-Tour/wiki/Patches-2.0.0)
 
 ***
 

@@ -52,7 +52,7 @@ by: [0xSUBZ3R0](https://iosgods.com/profile/6097-0xsubz3r0/) & [NoFearGG](https:
 * [2.9.2](https://github.com/knobse/Mario-Kart-Tour/wiki/Patches-2.9.2)
 * [2.10.0](https://github.com/knobse/Mario-Kart-Tour/wiki/Patches-2.10.0)
 * [2.10.1](https://github.com/knobse/Mario-Kart-Tour/wiki/Patches-2.10.1)
-* 2.12.0 (Soon)
+* [2.12.0](https://github.com/knobse/Mario-Kart-Tour/wiki/Patches-2.12.0)
 
 ***
 

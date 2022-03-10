@@ -5,12 +5,12 @@ Ticket-Id
 | 90001 | Coin | Coin | Coins : Get these from races or Coin Rush to use |
 | 90002 | FreeCurrency | VirtualCurrency | Rubies : You can use these to fire off the pipe or play Coin Rush |
 | 90003 | PaidCurrency |
-| 90004 | SeasonRankPoint | SeasonRankRewardPoint | Grand Stars |
+| 90004 | SeasonRankPoint | SeasonRankRewardPoint | Points => Grand Stars ? |
 | 90005 | ItemSlotTicket | ItemSlotTicket | Item Ticket : This ticket spins your item slots once per race |
 | 90006 | SeasonRankPointTicket | SeasonRankPointTicket | Star Ticket : You can exchange these for Grand Stars |
 | 90007 | CupConstructTicket | CupConstructTicket | Quick Ticket : Use these to access Cups sooner |
 | 90020 | SPOfferTreasure | TreasureRight |
-| 90021 | ? | TreasureRight |
+| 90021 | ? | TreasureRight | Pipe : You won't know what you get until you fire the pipe |
 | 90100 | BoostTicket0 |
 | 90101 | BoostTicket1 |
 | 90102 | BoostTicket2 |

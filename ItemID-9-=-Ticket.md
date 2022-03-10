@@ -6,8 +6,8 @@ Ticket-Id
 | 90002 | FreeCurrency |
 | 90003 | PaidCurrency |
 | 90004 | SeasonRankPoint |
-| 90005 | ItemSlotTicket |
-| 90006 | SeasonRankPointTicket |
+| 90005 | ItemSlotTicket | ItemSlotTicket |
+| 90006 | SeasonRankPointTicket | SeasonRankPointTicket |
 | 90007 | CupConstructTicket |
 | 90020 | SPOfferTreasure |
 | 90100 | BoostTicket0 |
@@ -37,7 +37,7 @@ Ticket-Id
 | 90401 | ScoreUpTicket1 |
 | 90402 | ScoreUpTicket2 |
 | 90403 | ScoreUpTicket3 |
-| 90404 | ScoreUpTicket4 |
+| 90404 | ScoreUpTicket4 | PartsScoreUpTicket |
 | 90405 | ScoreUpTicket5 |
 | 90406 | ScoreUpTicket6 |
 | 90407 | ScoreUpTicket7 |
@@ -45,7 +45,7 @@ Ticket-Id
 | 90409 | ScoreUpTicket9 |
 | 90410 | ScoreUpTicket10 |
 | 90411 | ScoreUpTicket11 |
-| 90412 | ScoreUpTicket12 |
+| 90412 | ScoreUpTicket12 | PartsScoreUpTicket |
 | 90413 | ScoreUpTicket13 |
 | 90414 | ScoreUpTicket14 |
 | 90415 | ScoreUpTicket15 |

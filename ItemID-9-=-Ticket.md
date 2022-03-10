@@ -5,7 +5,7 @@ Ticket-Id
 | 90001 | Coin | Coin | Coins : Get these from races or Coin Rush to use |
 | 90002 | FreeCurrency | VirtualCurrency | Rubies : You can use these to fire off the pipe or play Coin Rush |
 | 90003 | PaidCurrency |
-| 90004 | SeasonRankPoint | SeasonRankRewardPoint |
+| 90004 | SeasonRankPoint | SeasonRankRewardPoint | Grand Stars |
 | 90005 | ItemSlotTicket | ItemSlotTicket | Item Ticket : This ticket spins your item slots once per race |
 | 90006 | SeasonRankPointTicket | SeasonRankPointTicket | Star Ticket : You can exchange these for Grand Stars |
 | 90007 | CupConstructTicket | CupConstructTicket | Quick Ticket : Use these to access Cups sooner |
@@ -18,11 +18,11 @@ Ticket-Id
 | 90104 | BoostTicket4 |
 | 90199 | BoostTicketAll |
 | 90200 | StaminaTicket |
-| 90300 | SkillUpTicket0 |
-| 90301 | SkillUpTicket1 |
-| 90302 | SkillUpTicket2 |
+| 90300 | SkillUpTicket0 | PartsSkillUpTicket |
+| 90301 | SkillUpTicket1 | PartsSkillUpTicket |
+| 90302 | SkillUpTicket2 | PartsSkillUpTicket |
 | 90303 | SkillUpTicket3 |
-| 90304 | SkillUpTicket4 |
+| 90304 | SkillUpTicket4 | PartsSkillUpTicket
 | 90305 | SkillUpTicket5 | PartsSkillUpTicket | Driver Skill Up (N) : Raise a Normal driver's skill level |
 | 90306 | SkillUpTicket6 | PartsSkillUpTicket | Driver Skill Up (S) : Raise a Super driver's skill level |
 | 90307 | SkillUpTicket7 | PartsSkillUpTicket | Driver Skill Up (H) : Raise a High-End driver's skill level |
@@ -30,11 +30,11 @@ Ticket-Id
 | 90309 | SkillUpTicket9 | PartsSkillUpTicket | Kart Skill Up (N) : Raise a Normal kart's skill level |
 | 90310 | SkillUpTicket10 | PartsSkillUpTicket | Kart Skill Up (S) : Raise a Super kart's skill level |
 | 90311 | SkillUpTicket11 | PartsSkillUpTicket | Kart Skill Up (H) : Raise a High-End kart's skill level |
-| 90312 | SkillUpTicket12 |
+| 90312 | SkillUpTicket12 | PartsSkillUpTicket |
 | 90313 | SkillUpTicket13 | PartsSkillUpTicket | Glider Skill Up (N) : Raise a Normal glider's skill level |
 | 90314 | SkillUpTicket14 | PartsSkillUpTicket | Glider Skill Up (S) : Raise a Super glider's skill level |
 | 90315 | SkillUpTicket15 | PartsSkillUpTicket | Glider Skill Up (H) : Raise a High-End gliders skill level |
-| 90400 | ScoreUpTicket0 |
+| 90400 | ScoreUpTicket0 | PartsScoreUpTicket |
 | 90401 | ScoreUpTicket1 |
 | 90402 | ScoreUpTicket2 |
 | 90403 | ScoreUpTicket3 |
